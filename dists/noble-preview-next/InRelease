@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: noble-preview-next
+Components: main
+Date: Sat, 05 Dec 2026 08:04:42 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: noble-preview-next
+MD5Sum:
+ 5f2c5ee9a662c8a47c252ad192a14ea8             6182 main/binary-amd64/Packages
+ 841eeb0f64d79360be747495fccf54be             1945 main/binary-amd64/Packages.gz
+ 2b62af201d47f4fd63f07b13e80bae95             6184 main/binary-arm64/Packages
+ 49be0fd3ca2c45d2e9ab539f2132e178             1941 main/binary-arm64/Packages.gz
+SHA1:
+ 0f86352a16966c725d85cc078ab8a44f6e05f322             6182 main/binary-amd64/Packages
+ fd951c3c0a9aa9cb55c68e547c2191e90c665c74             1945 main/binary-amd64/Packages.gz
+ 6222707b4ec108c33279ae7a1783ec1e010f8a1b             6184 main/binary-arm64/Packages
+ d700cfb178430146aa9b31852fbd0caacea85008             1941 main/binary-arm64/Packages.gz
+SHA256:
+ 9673192171babc237c0a756e43ab7aa69b162d53310cafb9dcea64705ab504cb             6182 main/binary-amd64/Packages
+ ea76d4def1a281778ad878c63aeafb4f84c23d46a28bb681b5ecf4706ef28259             1945 main/binary-amd64/Packages.gz
+ b40d45bc91544455fb52d1b972b950df415c50605343408f9513ea6a3f496410             6184 main/binary-arm64/Packages
+ 9f9ab8f367c0bfe9155df7a5c1571ba9e2b6d84d77bf15ef69d43cbf3aa7a409             1941 main/binary-arm64/Packages.gz
+SHA512:
+ 62d485e922944b7dc9c63f633a3f626c6f04177326138391cada9a73cb2ffe15d2b52db398fb1d1834e74a8398c09c1950f7a3845ee64c3c7d2621a51ec11769             6182 main/binary-amd64/Packages
+ 94c8c3f2134b56c0e0fb0a662b1b9f705b280254df31be326b07bec45e7549bf2a72c856743ea8e725440acb3591bb2d23efe861e4c0d78552dc171240244a35             1945 main/binary-amd64/Packages.gz
+ 40715070403b86fd9927ae9c8d66b362557000daee23ec3f81871644543c56992b84df7b04edf837112a124521ad163c54a15e5e7d91174817f1d82c197d52b6             6184 main/binary-arm64/Packages
+ 4ea2a021905ea34bd988dd18158e29ab7c120bfa837a97684b9884212ef6c9746876ae966867d01df2b412e6ccb59d66a42d15328e3ecfb87b786c29a8893316             1941 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAmsTxZoACgkQY53pI6oI
+kEqxUQ/9E9W7w+gmJiht359PvkFoQMcRc6B/CAzcWntAo0LMefrpLy3Bltj19px2
+V9s0HBjtoRp1ReCCss7LOCYwQzM2COZEj9D2w42fJE9YpktSK9xlqSyi79NNYM5F
+fFNIy3R9y1yGs4DP4TtO98A4aE9vfxg6CZiyT9UZH2Gsg21kTMJnNf4K935ZdWKX
+JLQZ49yIMXscqD6kO3rybzeVjGinEYr1WaDWHqkYF0AnPmMPghJ0O9TWgGGevQKh
+mwg7fL9q53yUTTJqUPZTE/iGp6wSdhx/whwsofXS+Z10k3ObnMa/GGHVfQjUpR0W
+/NSVkgy9jbEfJ1Tbjd2n45eb2r2YKVSG0nXLIMJfzQvOTw4GeH4oe9ZOTOXzxc0O
+klzVjxdqpPPa3ndKIRAKiM2teo/LaFyyq/PuDnXE2Gkv/SWlEBFcOjwsxuLshPAq
+Eqwcpiq0dL6KO2BnArSfk+FojlLgoOVDpv/kt6ocPaDBpJvgDk5oHhUjEDFURCvw
+fdr6RmrhnFvM+rFyUaV6dUb2U9NfLwEDEo3dGv8OGs7A3qTWTeuH2qAbpdqq1/yz
+Xp5EvQsQn80rAkZlU2Y5nj7cRUwWZnOzwwesveCOwUHOPIfXXh3bNA94WCRqmw0X
+d/TzWuyvgZ1lCxi7JuBUH3buKW06yZjFqXYghMHwSCmhPovpNWE=
+=ns8p
+-----END PGP SIGNATURE-----

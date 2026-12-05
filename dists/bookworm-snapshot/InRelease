@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: bookworm-snapshot
+Components: main
+Date: Sat, 05 Dec 2026 08:04:42 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: bookworm-snapshot
+MD5Sum:
+ 228e5f91edb2a5aecc37ba16e3229288            22029 main/binary-amd64/Packages
+ ad2cfef26d2d4c8e8914599e64f43f51             4004 main/binary-amd64/Packages.gz
+ 441e51c1582f6ddec3f28fd85b29cf2f            22029 main/binary-arm64/Packages
+ 0c3d7198a093590d32b48249f9980bc6             4012 main/binary-arm64/Packages.gz
+SHA1:
+ 81920c641142ce95fc1fd684e6c17dc99a37c057            22029 main/binary-amd64/Packages
+ 0b621997f193a90ee4b7bd38681339f766044352             4004 main/binary-amd64/Packages.gz
+ d2a377cb07a1934dbcb2af90215ed432b1352716            22029 main/binary-arm64/Packages
+ 14a9de0d70d843e3e74b44d8a28a693dc9c80866             4012 main/binary-arm64/Packages.gz
+SHA256:
+ 9de5628855a29ba70c74ca7981e46f7a336722ec90c6bf8e47289d0b7a2dcf3c            22029 main/binary-amd64/Packages
+ 1f95e7accccff52586a07f1a548749c0af0b6e4259b88e74cb7795e272714c49             4004 main/binary-amd64/Packages.gz
+ a51b4266e651d9d22d1f42566d7d226a493a0a462a60ffb97c68c4345ab132ea            22029 main/binary-arm64/Packages
+ 1f50ede4417cb17b4847dd567895848fc15ff664b7406e7879aafefe30ec09d2             4012 main/binary-arm64/Packages.gz
+SHA512:
+ 63b6749ad654b233f0e79f8f6c24878f5abe7cb2fbf1a40a422913387ecc70419d979bb2102af162fa7ab5ea2ed3126bd15f1b506f13ca58c4ee0440fa979611            22029 main/binary-amd64/Packages
+ 5eea108a20c1fa2dcce7b6addec7736d70be51605379a3c48402b47566907bf70ad0cacba5030d2167004bed60436e9d2fe07b7b97173550380ffe044d54f60a             4004 main/binary-amd64/Packages.gz
+ f87abb76c18fe87966fb821bb31c54248f88c4dfca7666287fb7ef6d928825bfe62806844571334d6c2abe117dd7a5e0666fecaf2afbdb40c0a2ab4c046aa05a            22029 main/binary-arm64/Packages
+ d4445521be83f4580430b5ce7ba82028552c95cfccf89af33d7070a2a3e081856bd4870f877285761373d0eb8c037eee9dff0afa0d280fb334aa8c2e59648194             4012 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAmsTxZoACgkQY53pI6oI
+kEpfLQ//Xc3busQUb/9FaOLJFagkEO35pMJvRrnQAHRxLMcaLqVGD1CX5Jfut1VD
+Qj1qGKuBs+PYduD5uPpnjGk03HG591QKYaXIJYCLqvNk5k7kwTXLfuRGd45SgorR
+i0Dk+Kp0zMd8y1Yu/SJC/jX3P2aZHDb2fMAHz6FuFTnoMEJX/LTU3c0ydHMSWUv8
+we55NHA4Kms5a0aL9/9XYFioHnuGM4s2/LmuWhKCOPHkjQbnD7S29soLbfxYKS8h
+27qozlXVAUc0DoT3GS1c8uhskTw/9wZXPrB8GpHSr9d889+8WDNo8lXInkQ/wryw
+WJc2t7W9xHjzajqhidAa6MoRsR+tkrxC0N4tr1wZCHKyHGRwMeNBrx9fXRtrqfzg
+U1a/MJAF+l83C6FSf7kgmVnSHBvAkJEVlIHOK7MygWRVimvf/JalBVsdV6xUtIEG
+g10RYi3pxAzQf9zG8J3PLgzMInBO/lydAp1K0Me3XhjzuzxNQjMRTeb4ZhQ+94KD
+n7dM2EH6BCADzj+GipsI1DZcCqM2JHqdKBQajBM7+2hsSqfRgsuTUdzAfoxIdZ73
+CppMMqYLC8mICSmG0HEM38XYFGd2/r7l9G2H1DgUkgm4xRnGac65U9zFyHoGCbnX
+Th5X8+VS63U6fJaQLgZ0NspQF2qak3uXDVU5pHjsWtngPHsz3yU=
+=a0fV
+-----END PGP SIGNATURE-----

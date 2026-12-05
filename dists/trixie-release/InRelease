@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: trixie-release
+Components: main
+Date: Sat, 05 Dec 2026 08:04:43 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie-release
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 0807ab0deba4e485c984a5ef5f46c4da               29 main/binary-amd64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-arm64/Packages
+ 0807ab0deba4e485c984a5ef5f46c4da               29 main/binary-arm64/Packages.gz
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ 8356d102565336b9de05948530290baafbea8c1d               29 main/binary-amd64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-arm64/Packages
+ 8356d102565336b9de05948530290baafbea8c1d               29 main/binary-arm64/Packages.gz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ 6335aa3e386e57ae8fd97ada85a54dc9f46590923141efff09a30df28ee0c860               29 main/binary-amd64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-arm64/Packages
+ 6335aa3e386e57ae8fd97ada85a54dc9f46590923141efff09a30df28ee0c860               29 main/binary-arm64/Packages.gz
+SHA512:
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ 4708aeb86cccd3d0ba1343c5521ecd358df90cafc04a02a6de0b43d1f995fb4ee71b5c0f2a8cebea60dfff2c4be2af96948f3acac79423c8b834278fc376e0f5               29 main/binary-amd64/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-arm64/Packages
+ 4708aeb86cccd3d0ba1343c5521ecd358df90cafc04a02a6de0b43d1f995fb4ee71b5c0f2a8cebea60dfff2c4be2af96948f3acac79423c8b834278fc376e0f5               29 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAmsTxZsACgkQY53pI6oI
+kEqudg//dtutmCrd+4OGnI5iH4peqtsSU/uEyf2BA8jPuPOy4TPQdju0KJgnxS/R
+oo0m6tjfhgwQiazff/NlQhDOO6C5YrAaXupigQo8/700UBmxfbJuziSlC49Bj8F6
+b1nw6si78q12xq6b7xIJSh0GRYNPsGA2uB0W721i0OZpuEaz4taLVLoDT/pct4Fd
+LSy6Me7qkNvUrs/plCfx6VYNr9MUQUDrY5mksosY7KIejQPXsMnCqeQ/xwOCapix
+Ydvf13Ixb8BC8eM8vNURACFwiOXaKoXy2xLh6tkvpsh9ivAQEMH2LyoicNF8yg+k
+cGiNK0KDcEWVFlkearhcUFByw22RotxHeiJakZuvCnsPdWH9KItDlCHUELDuoLYJ
+75lZCWog4a0vcDmtR4U68M6JaiapXi2PkJy0XZA32QXplEZMISwzIocIyduhaULf
+3uy+BSxE9hqHWk/8b5Erc4kk21TCy+tT8bshVDs2vBHyASOW9Ysr6N+jGbCeAnG8
+u9pbKaqd882u6bzppk+e+tI2NwSOhaZuaPfdTHfSydxP8PKcM296l6jLKGSPini3
+9wP8i05EynO5qaO27T+6o1bubN73q5E0uyvrlcxzyF5zR9IHoAr66IhoRchMnZ5i
+jxKh/136tynX7dlUPWf9eKe8mhj2ZsZOJuER4icGB4PhkEVxUHw=
+=2DIk
+-----END PGP SIGNATURE-----

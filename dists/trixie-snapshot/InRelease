@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: trixie-snapshot
+Components: main
+Date: Sat, 05 Dec 2026 08:04:43 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie-snapshot
+MD5Sum:
+ e4396ddbcd48200ba09d15ab02740dbc            22645 main/binary-amd64/Packages
+ 32af7deca9b79ae46689fd7a2021c38d             4035 main/binary-amd64/Packages.gz
+ 032edfb7bf1b8a4ee1381d18dfd619a0            22645 main/binary-arm64/Packages
+ 5ae84b951753118f6441da7ff31d38d4             4048 main/binary-arm64/Packages.gz
+SHA1:
+ 1bd60ea599e00841f003fc8dfe7d904e0800a0a1            22645 main/binary-amd64/Packages
+ 3c0ec3796a32885c357a872ba9faa14f350f1820             4035 main/binary-amd64/Packages.gz
+ f4d6e01004f85701ac8b82ba3dcedc614f891593            22645 main/binary-arm64/Packages
+ d16b6a292c100647ec63d0db0c1fbdffb07975fa             4048 main/binary-arm64/Packages.gz
+SHA256:
+ 6fb7f096f75c32a24c25cd963e157d9f0c9d69c1a3f47ab996db324a42361b0b            22645 main/binary-amd64/Packages
+ c8e78ce51a4214bba8bd8dc0cd8bd17dac6b998bac99b89d121fd22024bd65e7             4035 main/binary-amd64/Packages.gz
+ 8e885b2b75eab1a846eff89c3d206aaef44ca137673b80ccf5068f69423b24c1            22645 main/binary-arm64/Packages
+ f473c7da119bc5cc2a5b7be9af38e01e400560628b35be705ad2b0f57aa2631e             4048 main/binary-arm64/Packages.gz
+SHA512:
+ 347dab4cca38df26467dc9af08034dec4922aac36489911cc257ce5e033b13a3ae7fb9e8a0786269dc014be118b756726977675a3f671fc0fdde6e92de83ffba            22645 main/binary-amd64/Packages
+ 6d3105a3c4133a0abc0440752c0dcd2a9e5aa0f0ff2937af7ae27f85f60466f1aa3958aa423447474d4161fc752040a6c99568149d9b2a27825558ad8ae16a2e             4035 main/binary-amd64/Packages.gz
+ de93fc3846315cf7175dbd65ba3a7634221b770c243a80ebf2f462011ca0b9074aac3af61b0c96102d481671bd1e935fd40d07af00aab37bb766730a41b72eb1            22645 main/binary-arm64/Packages
+ 2e4eb681095fa7f30b2861d8a80916694be434678df4ca50f3dd99df64bd3ad6fce1877eec8c64d93d0b233e86744d36e607e1360c6e2d0ec5187ded83481501             4048 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAmsTxZsACgkQY53pI6oI
+kErZxg/+NYOhNjOXL5xsZ0TmXcH3DuAwSLr3bBre/wv50f7N7lNqFvxz1yLKa5VR
+wXIwg/mUAfVnfoQ4fLhCtmNIpi5rzieXK2PUR/nsiDt8nT3uQb2mIfqln8MUpSn1
+oGf/vUH+jUVvJFl7ABc5qrcE1DsKEHBihLAwHDcbJskM6+e3fwh5LBqELp9/3lLS
+4+dHdUj3iBWVUvikykuLEDXGO66Dby3YMl30Mt/mYkOUQjHoC0hJRGf3gUzu+Bg4
+CNowH4Q1tPLZCe0Mov7Ib3kWRF0iTQY3l5UHwqUVEU2tZhc4qFfN53rLAB+V/EtF
+f+KHN4DkDcgNRiJ4BbhU7DcJQKGqGl6Pl4Ktz1jEpGd/DZm8G1Wb3rBg0lMQFgap
+Im809paMm3PL8WuyLn0Tqdaw8G0Z3Szi+2SmxdT+4fZiQspcUEiXXu1EwiSQU5bd
+64eInw97nDO7kS0quDUw+FR4+aNa/RC07XGJgxyQd+sHeI5Zdj0qxZ5cxnnq1exv
+LkkwR7DjXHz8EYQAnBnphumfwEdRdxvGKsVJoNW9bJQ9C+25HKLaAHS9QmMKvwcs
+AarT4prCzO8UOoQFIYl5jFWHvu5N4dhhXpR1JSDaRJxZ58ZzMAmppwYvh6Baaizr
+wfCnEj7YOqgz6qGz1fPJlqBVslqrWOFdtOHBWKF2Hv2ibKDBppE=
+=37vW
+-----END PGP SIGNATURE-----
