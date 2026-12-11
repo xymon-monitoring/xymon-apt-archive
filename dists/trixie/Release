@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: trixie
+Components: main
+Date: Fri, 11 Dec 2026 15:38:24 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie
+MD5Sum:
+ 3af5bcf7dc2d267f8cb66fb2ae78dabe             2979 main/binary-amd64/Packages
+ 926dee56a181537f10263e1d274e87d4             1501 main/binary-amd64/Packages.gz
+ 5992439cba8599793a5eaadc7ba5daa3             2979 main/binary-arm64/Packages
+ e3b10a4802b9faf1c203d39f02360cce             1504 main/binary-arm64/Packages.gz
+SHA1:
+ f309375881dd7c56aaa5e51f46ac99467414f6a3             2979 main/binary-amd64/Packages
+ 4df6f699edd03eff79b5eefd26668a51e3514854             1501 main/binary-amd64/Packages.gz
+ 251e7cbb1b43dd08fba9beae6840dfa2f0dd0c9b             2979 main/binary-arm64/Packages
+ 0186a6e1c3d21b0eb031f43a315a4e8a793f1aab             1504 main/binary-arm64/Packages.gz
+SHA256:
+ ab1a965ade42effc3825877a3ac93294bdb75e978c1044dc52d88f1b4b8906dd             2979 main/binary-amd64/Packages
+ bf35062ad3e24725c80ccf39078bb802cd410da358ef54608e24fba54f6dfa13             1501 main/binary-amd64/Packages.gz
+ 6791e1ce9b31579be29bce9c45b8561eb6a9af06d3358386cb9e31726efbad3b             2979 main/binary-arm64/Packages
+ a0af37ede45da040a8645d997ccc779b8d465e7dbd87ec4f460278e22bc847fd             1504 main/binary-arm64/Packages.gz
+SHA512:
+ 53e650b6a5bcf6a3fd8a5d9011f424959f4c81a3bc99cc15e487a124f676019ce26194f23b544b6678dbea3a53841391fae4df99be0526f4fca4b270a42781c9             2979 main/binary-amd64/Packages
+ c587acfb221d1595a33a0e82689833377406d4581cea656655bba5060e331f63c9c4290afd70205b25c2cd78fd41dbdaecfad23eb5a234f4518de84507277106             1501 main/binary-amd64/Packages.gz
+ aae30f7854f0e05d1ec654af22e96bed4a45d02c09dc4f52bbcc1cca255710b6c6f4f8a0123a349e6f8b228fc7ce7bd4eeedbb7b461c7cf49c6971f53469e54b             2979 main/binary-arm64/Packages
+ fda84cfd8387f8b36a7e10f986516684724fce65e8a48153421cc9904d9a14c437d18369c7e084837ad103228036a442f0e6932d27d9558059137c731a53d6c6             1504 main/binary-arm64/Packages.gz

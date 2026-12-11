@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: bookworm-preview-next
+Components: main
+Date: Fri, 11 Dec 2026 15:38:22 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: bookworm-preview-next
+MD5Sum:
+ df1b7226ff1b0840b7d813e545261690             6160 main/binary-amd64/Packages
+ 806e1de8feea647f8d8603818b9bbbb2             1946 main/binary-amd64/Packages.gz
+ 4ea16b76010de4b1082c3a45cd8f5833             6160 main/binary-arm64/Packages
+ 9362e11cab2293af0449ffaf4a8ef75b             1944 main/binary-arm64/Packages.gz
+SHA1:
+ 85973b5143545fce2af7d105cd630d2b62033e3e             6160 main/binary-amd64/Packages
+ 209fb90b0f10936edd01e32484f18fb31d8df93b             1946 main/binary-amd64/Packages.gz
+ 8d851f0288e4cfee4534f7f293c89e19a631e2b2             6160 main/binary-arm64/Packages
+ 3d13477091adbcc812f6aa0dcea756a755d48876             1944 main/binary-arm64/Packages.gz
+SHA256:
+ 23f7289410df7e1cd2874c4e705d9a98ced1c1cee9d527e4c1ccf0a320f45e2c             6160 main/binary-amd64/Packages
+ b606795c0d8efae955dc4d7ac10e6998be9e88e9d294cd14254db54a4e065fc9             1946 main/binary-amd64/Packages.gz
+ 2f53c4d4d50749d32efdc8aa392b053963032e6ca5b1f1dc9d3a6ab864decea8             6160 main/binary-arm64/Packages
+ 9a8f1da39a3e2e3a55e6fa01f7fa88727967f29e651da0db91ad775107d211d3             1944 main/binary-arm64/Packages.gz
+SHA512:
+ 7714bb43e96c16d45ea43433d90648e3504dd3daaa426b3fb93b2641eaa7468e1d52dc2cc2b516e8359aa5749a1bd9f5731b5cf1f3ecffd0336d1a880de79a54             6160 main/binary-amd64/Packages
+ 5b337858f3562beaf9ba24057a6f9a6783b3991528c7cd31cb3d4e63c2d7d2666e8e70b3b30e8414ff34f52c9f619c74c74eaaa60ad63dd1deb340ba55d73ac0             1946 main/binary-amd64/Packages.gz
+ 633989da658db115cd5f3405971952fc3e31580423f667f3dcc9e98dc3d0f6ea92b65f8dbeb7b7dfd676880efa9b56bc2b6cffc820347711b48b1398f636ed08             6160 main/binary-arm64/Packages
+ a8da7029c24d8cd913eac8aef4cbeb470e47548d6831129ae83289eeb30ca818145ed85a3bc49aba849b26300f2abb55e026554c5b52302b801595dae2f9f691             1944 main/binary-arm64/Packages.gz

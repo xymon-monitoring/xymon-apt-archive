@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: trixie-preview
+Components: main
+Date: Fri, 11 Dec 2026 15:38:24 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie-preview
+MD5Sum:
+ 78684e80b1580e231f4ff034f324eff0             6316 main/binary-amd64/Packages
+ 4d63d7572c0214def4a56a93a9f4f35f             1981 main/binary-amd64/Packages.gz
+ dd45cae732e69bd37de9c561f15b308e             6316 main/binary-arm64/Packages
+ 811ca5dce4a2e88af884de1fe5073299             1974 main/binary-arm64/Packages.gz
+SHA1:
+ c4624a20dc39b6c1a900624cd0a245c52f9fee21             6316 main/binary-amd64/Packages
+ 028fc7fbad37075da02c0206fc725eca8b70b41b             1981 main/binary-amd64/Packages.gz
+ eabeded9beb003dff4729256e0bedf7c087e5c35             6316 main/binary-arm64/Packages
+ eb203485f55ed98987551ee5a25ea8d002d971e6             1974 main/binary-arm64/Packages.gz
+SHA256:
+ 5e230fc2fc824d6864cd71392e9aaa557bbb89a34e755fcb0f309aa1d46d5ab9             6316 main/binary-amd64/Packages
+ 7bc3463ce4df77aa1c4117796fe457ed3f6fa1f0dfc04196bb98e991d8b59da2             1981 main/binary-amd64/Packages.gz
+ 843004d9811f8d917e3e43bf702d197a4345bb9a276785f99d02c7ac37a43ac1             6316 main/binary-arm64/Packages
+ fba221d983696379bdb498c51457da4a5799480591ee155547f042240592a512             1974 main/binary-arm64/Packages.gz
+SHA512:
+ 923f998ac487e4989285fafaa036661bfb5244abdd7062182a3f0d99e154c953842946f19df29fd28401d4c9ce30a23858213d4a9c922e7af21d621b0c0a7ca4             6316 main/binary-amd64/Packages
+ 28a559ad84a2ea3bcc3866b6f700334ec2c3d74ca23684c94673dbdfec5958f7a7c3b3890a58117ab36783ca334edbe8b444519296e6b0425554a1058336bdc2             1981 main/binary-amd64/Packages.gz
+ 92fed791ac8fa94c2f4ea9e2d4d79da2c2f4ca3c5656a77eab0cd050c6c9eba0dc26c0e18748ff784091f7a382bbb4f06f24809b318ad657aa635b139359f868             6316 main/binary-arm64/Packages
+ be7a53712be7699668e4efa5172a20ed05a8575093b7f93654e9fad7d3703d0091f967e0d2253c4bef227ee7a6a6cf3359c226ccca0a34cb96772a92bdd68c27             1974 main/binary-arm64/Packages.gz
