@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: trixie
+Components: main
+Date: Sat, 19 Dec 2026 05:31:19 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie
+MD5Sum:
+ 3af5bcf7dc2d267f8cb66fb2ae78dabe             2979 main/binary-amd64/Packages
+ cf71f3d69e47af18b75c00b157a15a8f             1501 main/binary-amd64/Packages.gz
+ 5992439cba8599793a5eaadc7ba5daa3             2979 main/binary-arm64/Packages
+ ae8e5c1cac22f6773f4a6d8361e5cf2d             1504 main/binary-arm64/Packages.gz
+SHA1:
+ f309375881dd7c56aaa5e51f46ac99467414f6a3             2979 main/binary-amd64/Packages
+ 6c802fa34203268fa38cdaf1449bdf137e6eda16             1501 main/binary-amd64/Packages.gz
+ 251e7cbb1b43dd08fba9beae6840dfa2f0dd0c9b             2979 main/binary-arm64/Packages
+ 2b47a54dc6037ea0f5c64a911928e853dc3e335b             1504 main/binary-arm64/Packages.gz
+SHA256:
+ ab1a965ade42effc3825877a3ac93294bdb75e978c1044dc52d88f1b4b8906dd             2979 main/binary-amd64/Packages
+ 6652d3db4a1772f1a4018c68aeaf5b76f733b0f4e7832b4d10acc5a4c5342d32             1501 main/binary-amd64/Packages.gz
+ 6791e1ce9b31579be29bce9c45b8561eb6a9af06d3358386cb9e31726efbad3b             2979 main/binary-arm64/Packages
+ 7bf804ee445189a6d09f20e3bb78a01bcbddb2a5abc379d87e6ca029f0a17b76             1504 main/binary-arm64/Packages.gz
+SHA512:
+ 53e650b6a5bcf6a3fd8a5d9011f424959f4c81a3bc99cc15e487a124f676019ce26194f23b544b6678dbea3a53841391fae4df99be0526f4fca4b270a42781c9             2979 main/binary-amd64/Packages
+ 3bc273869f2b8b60120373770e4d5ed00c76e4eb48e96b1d5e5881778f0d0f26f36820280ba44a13fa628f466180cc06e83f301081c3e837876ae5fefee19037             1501 main/binary-amd64/Packages.gz
+ aae30f7854f0e05d1ec654af22e96bed4a45d02c09dc4f52bbcc1cca255710b6c6f4f8a0123a349e6f8b228fc7ce7bd4eeedbb7b461c7cf49c6971f53469e54b             2979 main/binary-arm64/Packages
+ 6d86d2ac2ea4f66885beae37eb29338a7153b7988a4b44f2f7bb2edfbe1a07c09ecfb9c7b57224b8bc7ae5d212a218203497b42e99af7a4bcac580df452a835b             1504 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAmsmFqcACgkQY53pI6oI
+kEqIEhAAxWNHZDLXKikZ1VCbJbnRy84CEbmsBLtpbOMoEusCyqAqUnn9swZ/qIio
+XyuxeQtRtv7iS5bZ65lDptHGxVkrOyWwR9vPBo6fhnSPmECKOrPFDxKGO5sPQw4m
+AiTShYVI8Cn12Vhz0rBB91rDpF3U8w7b5mN8odXC+IElSKXPX0zExFMv+rlUcvYx
+3W2Wr0tVmIrcXFw5zlRJOnzT1xgIRObPHwUOj0oRq+geSCG2UYtxtVuqCH2zg53L
+6MSi/8ZM17UkpkosIpogK3YsMdTyLN9A7BWLUymvTyhc4T0S9E7ygXGB26RsHbnL
+h6mRIvL7ues0LTzF5xmvu3wYQmMQqA+/2S7OzCK5WtvkEbEHxgJZA+JZYTUCP95b
+s670XYiX6fmjrPeHPOcL7k0Z2ybksHNrUMpaEhTv7HXzwLR5Ar5CjA8gakL+n+sm
+Z/pwgcO1FEphJZa75fVLHmYC6K3uEWxvKZBHeA4KPGeLXlJjW8v9jR087xlxDcog
+iyUmf7nwmaz6MWv04qhsE1wjmR9ZfElchhRCSWl0f40bu+Ov6klCGaMcAxaEDyHT
++osahgPv11AO9H1I9zelE6Nl9Xt1i8vv2bNBhZ9O0/Boyeqi1SPaCGl984FyB/Dn
+zhYZaKDRZWy8hJqKoVpis1B+rxy8lqH9LB+Iqs4rYYXj4ZeFjNI=
+=z+7W
+-----END PGP SIGNATURE-----

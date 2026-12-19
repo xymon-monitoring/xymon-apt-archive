@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: bookworm-preview
+Components: main
+Date: Sat, 19 Dec 2026 05:31:17 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: bookworm-preview
+MD5Sum:
+ 97da2768a1a816520918c6448b189060             6145 main/binary-amd64/Packages
+ 6f4ef631143b475f6cac2511839f44c5             1919 main/binary-amd64/Packages.gz
+ f1f4d59291f5f8b5c7a83f5075a68124             6145 main/binary-arm64/Packages
+ f7a2663723e7b1debbe488c94c5c1d2d             1919 main/binary-arm64/Packages.gz
+SHA1:
+ e5883aec6c746c35f536ae37258fcfd59b03fb67             6145 main/binary-amd64/Packages
+ aa6a0eb74c676376f5d97cdcbca1f21ca3ef1d3a             1919 main/binary-amd64/Packages.gz
+ 9028695d2baf4d20d02481fadd4c5a8a94a55203             6145 main/binary-arm64/Packages
+ e38e70ba8fa41fe21d88cfb66a7c892869cee687             1919 main/binary-arm64/Packages.gz
+SHA256:
+ 7ad7b919dd570720e53d641ff49176f09236afae2e5be2712e9e885b11cbea19             6145 main/binary-amd64/Packages
+ 15046b9a826ba4c972ef59e774818ba7fad502e57b984235c6c1f7833303738a             1919 main/binary-amd64/Packages.gz
+ d1cb3e65c2e08ca909d9ed81c9632bf53489c0f0fc2c7fd45305129b3635f72e             6145 main/binary-arm64/Packages
+ e9d903ac404b3b625a3657a2e9a6f65679fb53ed6b3274068ab125fca40c76d2             1919 main/binary-arm64/Packages.gz
+SHA512:
+ 3302a497b8166454195d6cf2b16b6b1c9a3deb53c0d7a38b33dd9d9fbd312ed5eba3b5b2744412184ed2edec02ae50c1d6458ec9d642b6ca0a7464d699f36738             6145 main/binary-amd64/Packages
+ bde36a6a60e8e8c26f49a93804824f960b60dcfea928d2ab53125c8100696ed3234f31fe5eb350941174de6fcfdc0e8c2f3a2ec6e8dcf872c4d14c2727bc51fe             1919 main/binary-amd64/Packages.gz
+ 3f1ecb8b9518808ac3f971d22042282a8323cc1ab86decbc02a011509190b34dd0c38e5aaa5a6f7d8d875e168886551a54a9e347fa61eb3cd59f21605d1f951b             6145 main/binary-arm64/Packages
+ 2fc8598af79647a9fd352e612487fff7168027f5617d26acf8c322de46bebc9bf03c9b36048e115535e0495539bd9d9bbef0e58ebac6b6c8f68a1d904d951880             1919 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAmsmFqUACgkQY53pI6oI
+kEr1LxAA2Z5XqYdUDixZ3Y9SZh2ixWu8sz/i2dn/0Il/O4biyn7Booxn4o7qBjgV
+XGk4vojdAhDkPDfiKjeHXF+TJfK5PRZPhI3AWi/Oeb/rcTi5OY75xKTPGKf7iWSy
+kjTYbym0pdARQN6eUShVY6IVkTRopHJGCGQ1SBmLKLsL31C94nXgTTgRwwoBISke
+p9LppmAKs14i00bilETgXFtsgWjKMsWqoSwGkWAyv60lgQuaMgdTMzjUkV3Qlf4d
+0BKIVr1EepUoE8BQCgttCTqTwl4Cd3zw7vZM4T0ESQS7YDc3m15RAlbbQpxtcfXd
+7AjQLORbseyDZRmx8XOUVZUgz3Z/fCCjRoUnaJZSDDUKcq25Qm1mtnBS9hAZZ9yR
+Uc7kGNOW8C5AYpymUkENe2tWdivDHutFVVBtmYJz6DV1jMYT7HZ7Svhf/EFUg2fP
+KeEPgcVi0Clc3nlKPhVetjHqWAxPl0vzarddbL18upkj8z5OiYMiFDZNSQUWCE/X
+189NrsaM+3lOk1XmHG8dqLgmsHDkFf06Ofh81LOK3IzhyyYeXW93W0k7skwhZlBw
+9Kn5nkbDBbLkjXgg/D0lTLNP4N5JsYFDmE+kj3NY8N20tkGcnnHsWrYcOBlayrF6
+LhNMBvV5FSr1+kLkLxVwcpkUbznVzW5pHOMOhRwqEvK4hjn2tC4=
+=SECi
+-----END PGP SIGNATURE-----
