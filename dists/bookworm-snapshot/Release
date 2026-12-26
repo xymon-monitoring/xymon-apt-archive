@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: bookworm-snapshot
+Components: main
+Date: Sat, 26 Dec 2026 06:13:04 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: bookworm-snapshot
+MD5Sum:
+ d265ac9a6fe34e613876774ac0800101            31470 main/binary-amd64/Packages
+ b4326b321caabbd5b74c1d2ec819d649             5175 main/binary-amd64/Packages.gz
+ a634967e160784967b204ebf844a4254            31470 main/binary-arm64/Packages
+ 55d3e714abfac9bf9d37bbb7ad0130a3             5185 main/binary-arm64/Packages.gz
+SHA1:
+ d783d56f724527bc72ebefb9f52fc2b0f31ea902            31470 main/binary-amd64/Packages
+ 3520ce7dcc22a147984368164c710f23852f7735             5175 main/binary-amd64/Packages.gz
+ 8448723b4fb37e4d27c629fda3195cef63da2220            31470 main/binary-arm64/Packages
+ fccf83d25d4df11fd8476e9908a8545c6d173016             5185 main/binary-arm64/Packages.gz
+SHA256:
+ 8359183649d658c935db0a62fab39aab7d82d9e25ad499e3e9054f98a1701e5f            31470 main/binary-amd64/Packages
+ dcc530cc3641901effd0af60b687fbe7d641c6b448873a09dd8ae5b0da2062bd             5175 main/binary-amd64/Packages.gz
+ a2199c06d623518f2bf26ac32e246932719b3a48644e6465f0a6b745db0d18de            31470 main/binary-arm64/Packages
+ 22ecc99b2102732d58808064219c647538a3f04b8256f3eaf500cb5b4008f0c4             5185 main/binary-arm64/Packages.gz
+SHA512:
+ f6cae218cc467711d3c89cf3ed436cfa4e2fd0793048a9c54813a3b279091e05359851ce5ea3c7cf629680f8cb9d7517b719c12fa3b2e49f10907b9a0abcff64            31470 main/binary-amd64/Packages
+ cf7af3b4ff5ed40e443ff6f6d22adc7500ee54c55a9f2f4de40638d213488164f8c8b132ce3b064895d19647ffeb80cf8fdddb061cb7f368a544d01a6704f5ef             5175 main/binary-amd64/Packages.gz
+ 4ba03e0c61328ffc228a76aa973eaff3b2b4ab73f5dca3c4418889f20af6dbc868bb4820a2d2a88495707b303332c04836b5b5cd93b7b753b19ca00cc66308e6            31470 main/binary-arm64/Packages
+ 52ba370d7e9500bb33e2f1454ad3840c65cf946620a86ae89476b5ebe458aedc1284ff0506c4f3727df226eb511a873b58809c3af8b36c885c87e11ade5201a4             5185 main/binary-arm64/Packages.gz

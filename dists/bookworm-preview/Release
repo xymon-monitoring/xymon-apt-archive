@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: bookworm-preview
+Components: main
+Date: Sat, 26 Dec 2026 06:13:03 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: bookworm-preview
+MD5Sum:
+ 97da2768a1a816520918c6448b189060             6145 main/binary-amd64/Packages
+ 5b8e5f18f901ab31b3d2801b9adc4446             1919 main/binary-amd64/Packages.gz
+ f1f4d59291f5f8b5c7a83f5075a68124             6145 main/binary-arm64/Packages
+ e333cdaf353819243c8cf0242ed9af27             1919 main/binary-arm64/Packages.gz
+SHA1:
+ e5883aec6c746c35f536ae37258fcfd59b03fb67             6145 main/binary-amd64/Packages
+ e64a6d9e9cb0e4c5b887328e5236e0ea570cd254             1919 main/binary-amd64/Packages.gz
+ 9028695d2baf4d20d02481fadd4c5a8a94a55203             6145 main/binary-arm64/Packages
+ 42640f44d2399b9bdc423d7141589283d723e5db             1919 main/binary-arm64/Packages.gz
+SHA256:
+ 7ad7b919dd570720e53d641ff49176f09236afae2e5be2712e9e885b11cbea19             6145 main/binary-amd64/Packages
+ 9dec3516b9794008a2a06ed36f2cc757c31ab70c9535c97df080e699fdf88644             1919 main/binary-amd64/Packages.gz
+ d1cb3e65c2e08ca909d9ed81c9632bf53489c0f0fc2c7fd45305129b3635f72e             6145 main/binary-arm64/Packages
+ 0658f338c26f3aa890c413571c0c67bd0ee5b4550e82dc766a7a1c83d280f9a4             1919 main/binary-arm64/Packages.gz
+SHA512:
+ 3302a497b8166454195d6cf2b16b6b1c9a3deb53c0d7a38b33dd9d9fbd312ed5eba3b5b2744412184ed2edec02ae50c1d6458ec9d642b6ca0a7464d699f36738             6145 main/binary-amd64/Packages
+ 1a6aa8677353a101ace1cdf168793a94403ad5cdedb3f06d46183bf865357270f44f0e636b38d1749b2b5e22441f2941eb66c4cc1fb7c77ea4c3626a058563c3             1919 main/binary-amd64/Packages.gz
+ 3f1ecb8b9518808ac3f971d22042282a8323cc1ab86decbc02a011509190b34dd0c38e5aaa5a6f7d8d875e168886551a54a9e347fa61eb3cd59f21605d1f951b             6145 main/binary-arm64/Packages
+ 3d84f583dd978889e2ba43d2d6a524e06c465794a027baa0d69d43dcdcd0b18ca8b88c341b20d56623f1a4eee0f1eb91f2cbe4d5ef775b607293e2626fe65608             1919 main/binary-arm64/Packages.gz

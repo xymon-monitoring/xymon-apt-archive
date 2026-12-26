@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: bookworm
+Components: main
+Date: Sat, 26 Dec 2026 06:13:04 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: bookworm
+MD5Sum:
+ 32455bef3801e21172b0fce8b330bf2f             2894 main/binary-amd64/Packages
+ 573c9b3d4d3557143d340dfc644cf791             1475 main/binary-amd64/Packages.gz
+ f719b5a97939f0eae964936dcb60a3f3             2894 main/binary-arm64/Packages
+ 760b657be247037adfef6c163facad17             1477 main/binary-arm64/Packages.gz
+SHA1:
+ 061c86c173a4f0dcb24c78f4134dc5ddc5840f7b             2894 main/binary-amd64/Packages
+ f1a3d75b497b19dc8b8c10b3794c7a2ed33691ff             1475 main/binary-amd64/Packages.gz
+ 7dd162f3eee91b42e300e28e16d714d6fb85fd7b             2894 main/binary-arm64/Packages
+ c22b1d331ad5bda73afb7de8844bdbb706f6aea5             1477 main/binary-arm64/Packages.gz
+SHA256:
+ 4d7f29e59ae3bdb49849bd4075e2c9148bf6d696a9ec48d784c4098076957718             2894 main/binary-amd64/Packages
+ e7769c2974d592c0473b79d80b0d14ad4d95a77c4ab331fd1fc2eda060a7e19b             1475 main/binary-amd64/Packages.gz
+ 9c0ce72fb630aac8c02ba8bd8b01f1430a443968f55687b0cf61b66f9ebefa05             2894 main/binary-arm64/Packages
+ 983ac00f0854441f714653c6c0d7608fb2f78a9233f13f80bbde757fe7bdcf29             1477 main/binary-arm64/Packages.gz
+SHA512:
+ f742f76181cfdd7f9bcf1a55137fd4a4a84029f0d68fe0d13febbfc8d4f1e8f1f5e7bc1c053c2706cfdae9097746f832783e26ebe785f9ba463de0a723054469             2894 main/binary-amd64/Packages
+ bf9343a3cd36da2ad0897bca43613bc51e43776656d67cca880f8700ac01c7e04079e60a1407d5ad1b566925795ea7881e9026d14e82305eb224055655980f7c             1475 main/binary-amd64/Packages.gz
+ e71b260c4974de00998d648d605bfcdb56d2a34819a24780d52f76a690c089907a40c2db4395c40648bb45ff8f2471fa2b31d47d441a68d2a745e1a7477635ce             2894 main/binary-arm64/Packages
+ 9edbb921ef718c04140abeb94c029ea311c4763c9de0430043e89dbef313b5e7648a94e168dd1be3684bab705c2f49a71f9cf1537d91a52aa43ea92733a7bf0f             1477 main/binary-arm64/Packages.gz

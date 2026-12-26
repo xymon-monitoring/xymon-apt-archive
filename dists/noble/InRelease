@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: noble
+Components: main
+Date: Sat, 26 Dec 2026 06:13:05 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: noble
+MD5Sum:
+ 568530b64dae9a732ae3afdc0585a4d2             2902 main/binary-amd64/Packages
+ de29a0809a8c7cae7bb05f260bd0fdc1             1471 main/binary-amd64/Packages.gz
+ 70a56ed33e99c572cca48ab0be085fd1             2902 main/binary-arm64/Packages
+ 840a9918098a47921bebdd6253196a64             1468 main/binary-arm64/Packages.gz
+SHA1:
+ ad5a765f1b738db2b25a906c369c3fa1a1f4b990             2902 main/binary-amd64/Packages
+ 44f56bc647dfe47a2a11b5b01f4cde710179cb9b             1471 main/binary-amd64/Packages.gz
+ d60c0763430c191d1bf7dbb83d9678e308c65bcf             2902 main/binary-arm64/Packages
+ 38cab5909485a276871ec46b2ddab931441ed1c0             1468 main/binary-arm64/Packages.gz
+SHA256:
+ 5392df2463dada336031124901f43ec26a58e2e2c9ebec4a255fd4e94ebf8964             2902 main/binary-amd64/Packages
+ 31f1b16d9a2dc0896d0c29e627141a8043e4365efacc16ae02fa7ceb21ea0e7e             1471 main/binary-amd64/Packages.gz
+ 1594bb94f40162319c3a55da78c908ae1c225ad60539812be5d8208955e63e2e             2902 main/binary-arm64/Packages
+ b2b09dc67821a2f314c7cd32676638eba1766df6f59e48626741bd68649492f1             1468 main/binary-arm64/Packages.gz
+SHA512:
+ 3be6184771df83b8be4756218809155d208faacf5bd95ce54d497cb5ab2160cc64949f39a696b23dc1395569f25ab283315948048636288f74b52022b0573906             2902 main/binary-amd64/Packages
+ eb3f2a6b7f760941937d3f8277f0a3e7e8f30b948bd860bc56118f141f2566edf7f438b29cd81cec1b7c7a7e7cdf89c87a498c9ef3d683828fbc74b5ca76948a             1471 main/binary-amd64/Packages.gz
+ 14314ca2af3b8eb3f6f80e101b5050080d4e011c2a1eea21b3816c578ed2160b18d59d4ab7d563d413eacacdc5f049277c690d92c0d5879bb6b87739bb1b6c8a             2902 main/binary-arm64/Packages
+ 59e4b27c89c9276aca33c7206ee71620cbf51dd3358dafca28ca4288ec8e80b146d1c8fa8477ffd59078f7db1fc0ec1ef7be1cebf5a1c052ba6692c6c09521dd             1468 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAmsvWvEACgkQY53pI6oI
+kEqYxQ/+KtvTAEsCGUMae/z/ALMmyRHQFwQwxbPsRqZq6mOb0sJVJ+F6hwtBQDdO
+zqbZlZ6oxWq+062FoDfV1vULoUlkmKADoo8LLMj0adDazdYqh6fswAzQ2jVu5Sh3
+KlKw/PPafBLIdfNzusSqJF4DB+tZVRaidPDxKGNhKttlrqX3ZWikddJ/EN3/h0S5
+/32wcbTsQm7l5Qu2z+mGLFjYHXtUQWrSwDVIxF/sALvX3RXCE2DqCwOa/j4QeEv8
+3g5FrHTDQZcZKk6LjkWLcAI4rH5PRtdpX3wW0Oh/wITSXJyAGcy2laolXkRdjT27
+NFju4rSNAUi61W4+fUB17zAZrTPmoxIoBYipKEp1FCdi8piLc7q1/TKzoM/JL+UY
+JoLCP69WLTJnGtjATkec4LhRZLwF6wST/fuz5LZVIaKBT1M8yXEVM267rUG8+XTw
+l+EP+Ux6EFWOENEUfDVnG2/0vx3IOCf1RYoNlK0JkwK2TkML5i3ZSVezi95Dzymw
+MIrp47qtspavLlyv1My2KCwQ05KlUvHi32wBSMFtQ7qtx46gI2ktx2N6aQQhhFuM
+TXCheU3ND8QLv7PZjm2uO7NuA4wS4WXA1+vUtDGSQvxBFRBdfdmfFS4LGwl2VjwA
+kL1eqyifSmVqMa7C06xOAF8YpVd6VftOO0STuXuvikBe/rYhbeI=
+=DcCR
+-----END PGP SIGNATURE-----

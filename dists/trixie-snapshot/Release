@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: trixie-snapshot
+Components: main
+Date: Sat, 26 Dec 2026 06:13:05 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie-snapshot
+MD5Sum:
+ e0b03c41f3cbdcabd0c2fa256b4bf4b3            32350 main/binary-amd64/Packages
+ b4a3fba998cfb3ae49653eb949416fc1             5184 main/binary-amd64/Packages.gz
+ 98f50f7e87c3da53f591b564a7183d2a            32350 main/binary-arm64/Packages
+ 0a89f3f5149d6c080cfbeeac3405d381             5197 main/binary-arm64/Packages.gz
+SHA1:
+ a9e2c36abac9122d683f92740992de0ce420ec0f            32350 main/binary-amd64/Packages
+ ad3b2220beca91594231bd43c6dca094c4f904dc             5184 main/binary-amd64/Packages.gz
+ 46f5719419f9e95ae0ac9e7afeadf2d85336bc6e            32350 main/binary-arm64/Packages
+ 9dd83a15dcb0862c45a4e050b600ba69e832ca56             5197 main/binary-arm64/Packages.gz
+SHA256:
+ 77f5d70cb949c982f6014109ee464e1455216f02f50e8fcd8049766e0f2c8195            32350 main/binary-amd64/Packages
+ f58f0ff9d7decccc981d9e1244992ffbadd47f22fc95219caf1549d7a95c050c             5184 main/binary-amd64/Packages.gz
+ 2442ab7f69396ad211af0c7b286885c37aba773adba204ca6c1da255b7242940            32350 main/binary-arm64/Packages
+ 772bc16f7fc870ab880719fa25b9355dcbf6c7bb4062c6eec33613cd3d1a0e18             5197 main/binary-arm64/Packages.gz
+SHA512:
+ c4e499fbda2474c0636a5853678802eb7d12b150fbb2800ccadeb906b9eabebd378fe7c2391850887b2eef4307ace5e43a09aa4aa5cb4d0aef1bdd4185ce7689            32350 main/binary-amd64/Packages
+ 7c687f5a18f8dce0226aeed53d39311f88e31879d3bc079b5879d4e2956e045db0cb9f2d822f2dbbaaf3dbe92a27f04213729a4ca6c6946862ede6a9075e83b7             5184 main/binary-amd64/Packages.gz
+ 64966670e8bbe4aad0abd02b3dfc3d5aac80328b68f0159c7353456977ba200ec9149d47798cc992f0976322b11e7f333a9cafbccf47bc91ab283da405f709f9            32350 main/binary-arm64/Packages
+ a8bb9b8276babb0bafff9c784b91382de6b135a2f9204391d9ce4666439843f9ec09dd22aa38f4583a0142d85afe62ffac6096b6a40e09b546203f2fb4dc2fda             5197 main/binary-arm64/Packages.gz

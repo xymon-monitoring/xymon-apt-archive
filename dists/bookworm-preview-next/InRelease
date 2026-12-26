@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: bookworm-preview-next
+Components: main
+Date: Sat, 26 Dec 2026 06:13:03 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: bookworm-preview-next
+MD5Sum:
+ 5d0c52f57a90308e6b2a2196641922b9             6165 main/binary-amd64/Packages
+ fe2c5603322ea24f20c5abd6d322b3fa             1924 main/binary-amd64/Packages.gz
+ 2226c2ed5465407b2df8ef62c0737715             6165 main/binary-arm64/Packages
+ 22df35389f90ddf86b8073b4ccbd5e7f             1924 main/binary-arm64/Packages.gz
+SHA1:
+ db8ec4ebe81a0899c0373af58554a856cb87a4ce             6165 main/binary-amd64/Packages
+ 78f7863b765e8f68335f2322eae58aa2637249f5             1924 main/binary-amd64/Packages.gz
+ 76018c2307b81afc39277d9bc3f3f72a2407c732             6165 main/binary-arm64/Packages
+ 78128c2ab3ec393369a4bd43fa9dd30c9cdda174             1924 main/binary-arm64/Packages.gz
+SHA256:
+ 627c5a6936d854b5c746a13a28bf04fa670bb007705f983055ff48b8ef6305bc             6165 main/binary-amd64/Packages
+ 437f66a7af9ba25556c8c8dd5a70c451f5c862cf2e5c30975c2dfe9db9a6257f             1924 main/binary-amd64/Packages.gz
+ 39548b00ac4d0670304f79715d1b195ca9185f2abb051159d57c8a897b34419f             6165 main/binary-arm64/Packages
+ 01a5033ba646783afd79ec91909be0bc66c1c00ae4ad3291fbed6ab7f6203c71             1924 main/binary-arm64/Packages.gz
+SHA512:
+ 2862e9ae2f5d0af8ec635940a85512aab5b0726836295d964d0d3569b772e2af9914261513f6ee3235bbb19d556fce80e6baec49a6db1cd32046b6da8fece12a             6165 main/binary-amd64/Packages
+ 5252c04a1bf6d34cf3aa88d262937658f546be8337629fd637e7eb4f2d3935fecdce01387e6924a11651585025efe6048d3b9ec32672fd73a881a56c3aaef50d             1924 main/binary-amd64/Packages.gz
+ aa544351c14b3ac0609e4120a8e0da1c83f61c4c30dafc344b0d5a72d3fcc5c6c7fb7f74263d0d1ba7d255610744d0e8867d69d6254e8b03e6a67d407df62c33             6165 main/binary-arm64/Packages
+ 4b8327ad84d2360555107ab5fc635eb4421ab9e623d45b8d0fa64c4eb526a567e0826f3193d0e4b1fbe50da1539dc5e718733f5d1469fea822c34ef72200dc41             1924 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAmsvWu8ACgkQY53pI6oI
+kEp12Q//SEJBcTFknhYYo11qEoqDEYlyF3s2reMRO/S7BsgrknRx4gi1AONR+4GX
+uG9YscDNfNgEmqbEALiaNSAZT0yzpemNs7tiOkuSJe2Cv7n8h83mpvrWsOx/z+g5
+H7cCNysKIj//V7HcLtzWOfiE46/z9REriBaxg2vnG4gb004fFvgHeMa2trZD30Tt
+nsUDBr4nfHd7Aeli5n1S08xCl12YZt1Yncx3c7j5Rm8zegaaLyuel2xNHETNg8qy
+LK4+ckgTgTHywRRmTATRHaUmKa0Qht1hTXvQkIWAQfuR1sqFRhpQ7tOOQgKY8u35
+PnVd2UsJkhQADh221Rsl1fNk9STNA3b3BZF5zgtAh6CQFRLMIK4+SKJPX4gBoOyT
+Z3v2smyHQoP+UVJeXfxniSE+AS7IBGl+SwklCBLIqN5AeKw0ST1CebbgmiA8sITl
+TW03ijhYzojlODVqzfyefbRWoHjN+eeLrN4Gbb+PixWqqMmdOW+u6fkYHFSepxYk
+Xzast1bWatFTHICdj4lwQu88da45xGboF1mSLWGI7Ea5TjcoYPyOli4/Ml+n7AXR
+6b34HRiKoD8LgWTRYM5VQW7DyI/xJ193nsARWAXBjrXhhfn54M6CgOg0b2LnytFM
+TWUDId5yFWHZADUncXUUF8TGu3cEEdfSQqnPHovoKsRWMud8kZo=
+=cojD
+-----END PGP SIGNATURE-----

@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: noble-snapshot
+Components: main
+Date: Sat, 26 Dec 2026 06:13:05 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: noble-snapshot
+MD5Sum:
+ 521a27d6d0881c6743a6d0f4e2c2d6dd            31580 main/binary-amd64/Packages
+ 11c80cca6de0ebc5d5e650f029566ab9             5177 main/binary-amd64/Packages.gz
+ 7a9ddd6aa7709b7caee4d85cace7b002            31590 main/binary-arm64/Packages
+ 5afe35a40139dac15c2c98823c544390             5163 main/binary-arm64/Packages.gz
+SHA1:
+ 3053a86da917a06eb33129fa98c81d14886baadb            31580 main/binary-amd64/Packages
+ 0fa6f538372c4c9d38cd15f6fa54c0f794c8e382             5177 main/binary-amd64/Packages.gz
+ 6ba755eca3a8636ffff72719c576cf1d41babcf9            31590 main/binary-arm64/Packages
+ 63cbfe0566e231feb49b8756449e02f826559808             5163 main/binary-arm64/Packages.gz
+SHA256:
+ fb3de6cd917cd8c83ffc5fec62f46bce49f7be936821d02a2b46bcc032c38e93            31580 main/binary-amd64/Packages
+ 54d48efcb3142c2f4a40a529ce0d31c3c08fc8f1803ae2f08d84a02366079524             5177 main/binary-amd64/Packages.gz
+ 6f2c367c916b6a6af6c88563bc5f427fb023de55e6f73a255939d7d7d85ada28            31590 main/binary-arm64/Packages
+ 44122700efb229fe3c1fbfa4d484191972e526f365877fcbe2d359d466d6aae0             5163 main/binary-arm64/Packages.gz
+SHA512:
+ bb00f1980c38986cdad9755b7bf14176bb07ca79167c0cbd4cbeed26d4fab79fd43b8f20101effff78bcac3f6fd5bb7a3606028756f827fb101c4c2fbc9d2ea9            31580 main/binary-amd64/Packages
+ 55fd42ab13cde5352093de2f164aafb6c1da48904dea23049f5d31b5817350efda4219a326c2a7aa4a78425d90d2f137904f891b64339fe49d6927336d9b4def             5177 main/binary-amd64/Packages.gz
+ c99d277bd5e59bbfd1fbe5494e61994a5756a580c6d9a2c1ca3b74b8ac30be1ca79ee571095b99e5243560783a83d12f94e830499c65bdd8c82fe342647a7f48            31590 main/binary-arm64/Packages
+ 559151a44e8ca5d69fae701d0d9ddf4643e669422126d50df37e48df3529accb49905e56b5abd86d4a621cc1792ad7bcfa9001cdc36f39ad26565218cb19eb43             5163 main/binary-arm64/Packages.gz

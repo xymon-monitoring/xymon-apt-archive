@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: trixie-preview-next
+Components: main
+Date: Sat, 26 Dec 2026 06:13:05 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie-preview-next
+MD5Sum:
+ 2aba16d8e3e345a65119189d6bae651a             6341 main/binary-amd64/Packages
+ f4c12a28a827cb03550d962b01a3e0e6             1959 main/binary-amd64/Packages.gz
+ 7704f10fac07bbaf677f66095ef09459             6341 main/binary-arm64/Packages
+ e655d75a217039556eb6366f8ec69bee             1950 main/binary-arm64/Packages.gz
+SHA1:
+ cb4c495022a79f6a1b0ff8777c7dd0881e87732f             6341 main/binary-amd64/Packages
+ ac0eb82d8f29e969328d4231d71beeed3289221b             1959 main/binary-amd64/Packages.gz
+ 7797ace1e98ea018c00193f2cd330193367a757b             6341 main/binary-arm64/Packages
+ 04d152796cd4c77f8198350691ce8230331e58e6             1950 main/binary-arm64/Packages.gz
+SHA256:
+ aa40ac1a99269d8cf93f72b6fd0f1286e851d9ab5375b6df11ae845b1867115b             6341 main/binary-amd64/Packages
+ ce899f827ac776296cd89734e7143e2c01b38ad31e84681c2bcf7519508d5403             1959 main/binary-amd64/Packages.gz
+ dec938e5aa95a9e41b4f3ee031c7511962701622d11e64859d3bfc381577438a             6341 main/binary-arm64/Packages
+ e84293d93633e60a9f600e37daa2a45d9079419c5a22fb70ab9a8758c12ad66e             1950 main/binary-arm64/Packages.gz
+SHA512:
+ a3b16035a41777368d0b74bf6da50b45c090783dcd4b6fde4335880131a9f0a9e8d42b4407d32e4aafa3d4295b0ad523f272e1bd8bd18b4d9a76282a6f7f3de5             6341 main/binary-amd64/Packages
+ 0396f4263473dde210847b11c30fe2e69b549b05815eacbace307e26fd3944d2314abc7269bb5e97061a4773950bd2a4059c3c0ce54f3e5a5bc126b51e7b607b             1959 main/binary-amd64/Packages.gz
+ c24c135679a84194b5dcd329e8de9d5eb31cbaa5faaafad5167b0b08bbfea84f65d390d49d4b1f578c9060b62083169a110081a83438164115228a9e73b3a7c9             6341 main/binary-arm64/Packages
+ f49787745fbd121648b2207446dfd4636e83972dcffbbbaa746fab207cde4bb3b24dfa0939ffc0597e131aece2f6a0a66ee6501004c9cde4c46d875930bb229e             1950 main/binary-arm64/Packages.gz

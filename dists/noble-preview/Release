@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: noble-preview
+Components: main
+Date: Sat, 26 Dec 2026 06:13:04 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: noble-preview
+MD5Sum:
+ 98aa092b82f133daadf1db19bb386280             6167 main/binary-amd64/Packages
+ 4568ebf2c4d75fd089dffce93abf451a             1917 main/binary-amd64/Packages.gz
+ 417339495e3e68e674e0a3b5691068a4             6169 main/binary-arm64/Packages
+ 0cdf937cf4ba25b9d1519f4cf1449acc             1915 main/binary-arm64/Packages.gz
+SHA1:
+ fd079e45d7ffa04bb575f8396dc3a6abee2045ed             6167 main/binary-amd64/Packages
+ c870888f4f88868f5484940288cb9f67e5609fc5             1917 main/binary-amd64/Packages.gz
+ 1515e094fbb453fe20a87255568b4f4da1b0db65             6169 main/binary-arm64/Packages
+ ae5a7ee712cccbc12a64643f9060843882f7a21b             1915 main/binary-arm64/Packages.gz
+SHA256:
+ 13ef138fc0b07daa6f677f829b2e52bdd1ebc1013e563ed7fdbe0d5000648038             6167 main/binary-amd64/Packages
+ 6eaff4c075c4ec426f4458fb82952cd426f57c97104bfa588af774438a0b562a             1917 main/binary-amd64/Packages.gz
+ 9a8cc2d0bab15ac3c94174b4164f11053fb5242b9b8a39bf746d4b932065e0c0             6169 main/binary-arm64/Packages
+ 3aec38a67cb82d8e4efe8a3a50ae29b3b050190ce2b5acceeff94c81f050b6f9             1915 main/binary-arm64/Packages.gz
+SHA512:
+ 3435b81f3317749127a5434480a757d13f070fb03d3f8f3635db3f13b8e004cfb40c8eb716eb096cf35d5f77d02fca356e43966dc9dab6c730409ebf35213025             6167 main/binary-amd64/Packages
+ 3ebfeaf0e3f0e86860620c847cb1386e4d36e937f0c018a04d35cc7d609e17641029a834301ded83bdacaa88099bfe1d3d01e34a0f700da4bbc4bbd87ed32589             1917 main/binary-amd64/Packages.gz
+ d6981c55628319e20bc84aad317509d0c552d9a00c0002889b5905f6c60683002c00cff41b3c899eb2b24be0ef10cf1bbb243953af5dba63b9c42f00f74e980f             6169 main/binary-arm64/Packages
+ 70d8e82e95e4c658b26e25df22917cf609d59b4278abe5f8411ec96bffaef07bd39854fc5f5c763b04fdf9e12d27d730ba6a606ddcfe9a398a99fa2eda340aa7             1915 main/binary-arm64/Packages.gz

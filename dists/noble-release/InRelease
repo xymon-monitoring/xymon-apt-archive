@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: noble-release
+Components: main
+Date: Sat, 26 Dec 2026 06:13:05 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: noble-release
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ dbb5826d81331f3840d16bea6c7fe211               29 main/binary-amd64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-arm64/Packages
+ dbb5826d81331f3840d16bea6c7fe211               29 main/binary-arm64/Packages.gz
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ 1a67b2a6970e02f2e2e6157d5c5533a7781c7dcb               29 main/binary-amd64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-arm64/Packages
+ 1a67b2a6970e02f2e2e6157d5c5533a7781c7dcb               29 main/binary-arm64/Packages.gz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ c83c39c6011238d497ad3b6631252217ceb46295a78a2ec3ec2f13b5887983f7               29 main/binary-amd64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-arm64/Packages
+ c83c39c6011238d497ad3b6631252217ceb46295a78a2ec3ec2f13b5887983f7               29 main/binary-arm64/Packages.gz
+SHA512:
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ 601c5138b1b4df2481c92aedc93dc403366b231675897735fe8630f4899a46eae0366c8cc91d57cbcb794dac022a9f2c33dd4c157af83a3ff4a4d62ec446cbac               29 main/binary-amd64/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-arm64/Packages
+ 601c5138b1b4df2481c92aedc93dc403366b231675897735fe8630f4899a46eae0366c8cc91d57cbcb794dac022a9f2c33dd4c157af83a3ff4a4d62ec446cbac               29 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAmsvWvEACgkQY53pI6oI
+kEo3yg//XZIJd8hzFOZYDRdnE4qjAB6xbj8hmH9JXReK7xgygV1x85hal4NSzfRD
+Ef4vMjjgYx5LJIG5Vu8MXEOmN49p3YHvYzFEuN2YdDVh38yC+9DAtTxbqKHxfizG
+DsakOZU5xx4AKvJgFk9oVDNLEJZiGwhVJZRYw+ilAzZ5yAijm0MSgAIRPs7bQrRl
+AptG0xsfxcUzni7STSWfLI0AbrpL7TdZMjQ6iR7tfsEfW697BDTaufcWJHw0E6cW
+TAfZhJkLPq72qVo1oWhbvYeLwbrDpU+p0s1HT24fZQkgXSL5ZWFSphT1SJkOzzyx
+Bh2P6NLsbDfwdjB7kHcdQP43iHuR4cCzJzqLZ63cESdbuEO9Yxtz8f7ereBIrz7T
+uoh5CxGJxwRY0L2VqLxJ5yWe8P/CCQJd9tx4BfAe5ne/TA1jZYzOPIFZYiQQBKOd
+iBTBOzJEeHuDRYpUL90h2gV9nYYJT5X9vy5lpPBv5Ggxdp9hcCGGWIE7AcSHTQjK
+CPcwNH+1aPcIOaKWaMlZWCUYuYNpBh7S/xKS+h3UzV8V/KobIE9405IfPJZJFD/U
+LCb0xUh1gi6cpWjrUbeSFZ6l5gA5mEiXe82Y9oYZPrvTVfzjKO18eMMoYwcYQDfC
+K5af2rCIKsIrFTmpJ/BUATaOhBa3OTlkiUgbOezxTP2KNUC1pBw=
+=a+44
+-----END PGP SIGNATURE-----
