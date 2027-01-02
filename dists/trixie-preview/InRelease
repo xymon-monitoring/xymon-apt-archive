@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: trixie-preview
+Components: main
+Date: Sat, 02 Jan 2027 06:30:24 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie-preview
+MD5Sum:
+ 8d0cbdaada505741c0b8a6cae8c8dc66             6321 main/binary-amd64/Packages
+ 25221c9b3be4e66016e862bea26ee561             1954 main/binary-amd64/Packages.gz
+ da704f0aaf85f9dce88db8feecfcb06d             6321 main/binary-arm64/Packages
+ 3d293f8aeadb08fb10e343c3126fd19d             1947 main/binary-arm64/Packages.gz
+SHA1:
+ fabee3bd5fb750e72828892bd6d4dcb0b7a8e880             6321 main/binary-amd64/Packages
+ 518f02f602480ea1f740db19c1ab287528b828d8             1954 main/binary-amd64/Packages.gz
+ dd221dc297042f7726af3a6f5f6b9a3e43ae3b68             6321 main/binary-arm64/Packages
+ 9ce575dd3e8266fcf9670f286c6d397391a3a437             1947 main/binary-arm64/Packages.gz
+SHA256:
+ 552c7aaf76acacd5ff090755c926eac660abfda46670b6666fd92de656a1c20c             6321 main/binary-amd64/Packages
+ f5a9188f696862300cff214e39d603fb7340c951c168f81b1f5434378e1115da             1954 main/binary-amd64/Packages.gz
+ d3907435ed838f0139ac0722352b26aabb7530580f0409088b719b4163ac0208             6321 main/binary-arm64/Packages
+ 8d7c08c8cdde1b4b18328d1f7f826cdbc28a5769a32a3e1f6d991bc0ff3b4d67             1947 main/binary-arm64/Packages.gz
+SHA512:
+ abc472bf14bf5cdaedb7ce0e4c3b565be00ea9e1620c8cab4c92741aece9abdb76f0ebaad3529a1d85576a56f61033945201e53b30b5983ba49e8e45e842b8f2             6321 main/binary-amd64/Packages
+ 896b0ae590762f4767eaed1ceb81d5aa2f20ec3b1588bb8459400ae1180b3d8b557614f615270b6beec9b07ebd76d2559b999c9dc3d6551e661763595ec08230             1954 main/binary-amd64/Packages.gz
+ 9e81e4fa21c195232066188b456a3bd8ac085cdaa57f07e3a19d35c2e244d59cf893317ce9522be401a52c3f243d8d10b596a686648a378947d24d3c064665c9             6321 main/binary-arm64/Packages
+ d1f5169ef2bfbadbec42253a9bd47b304b7802f93d784ebe7afde591a0d5d61ff1ba1237437e0818130b3f517f2f0e79402b9221becab890e4eed545bd1befcb             1947 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAms4mYAACgkQY53pI6oI
+kEpE8Q//ZGs1acEVWoxdA55XomVvO0EDp7Dxz6esiAlFsj0QSIRFubtaY0qHC6Fv
+PTSJn47MEAGkHavVfTDWhGaSHmN8JHsR7o0V6kyQ4F65Zyg/E8Ze7fyMIuO2avgU
+sobuQkM1pbYvZf5AQuhRLDQg3ivXrvkJR4NOCEfieLH2RQmucN0jd8isvUHxDjCu
+flpwbOAMM2CRjaPKIzP7+kROyuRZ3IO0t5CAv00ozrhbcvg6ZUQPCqRt+KbthTkN
+ylVbqT1XcBDmuqmkabRZlu478NWVrrhG+oGSLP+Ba5F2U58u5hm/c46QLOTLaIKH
+qeuTbhvMcgUcM6PmRfian9TQwXG1bO4W/eBsLpxci5abjLP/Vy843xaPU04dWaM/
+lXIFb30Y05+2jeiEw2DQxIL1SfYrwrFeNOJErDz0Hli9A0eiF9cvWIrVkw/kiS7f
+CLWwzsnHmY2s5bzC8ioQhmAaPtVZG+Hv+c0up1NUujmeHR3IFlOWi2CO8UJYULlL
+XFTNHAmGRGLF33ifRqQU2myrzUqsoW1wEH1pHWAxR0gtmRqPbprW7EvV9sONxsB/
+NELT72uguQ3tYl+p2xqUXDsdZttW0lFYyvRVpGRu9t4JyGPzCiiaHAjxNSrWHYqd
+1/BoWwAuPNEnT/pNcKLO0/xF1zlKxkQWzrD6AGLC4DGYfBMYWXE=
+=FLyP
+-----END PGP SIGNATURE-----

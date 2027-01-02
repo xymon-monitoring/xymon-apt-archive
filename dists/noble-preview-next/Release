@@ -1,0 +1,27 @@
+Architectures: amd64 arm64
+Codename: noble-preview-next
+Components: main
+Date: Sat, 02 Jan 2027 06:30:23 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: noble-preview-next
+MD5Sum:
+ 295ed9cacbe21437bbd121adb2d01bbf             6187 main/binary-amd64/Packages
+ 1ae06eced4f8200b2bea2441f45a65ce             1922 main/binary-amd64/Packages.gz
+ d51aabc7fa4c9b8906a1bfbe9037cace             6189 main/binary-arm64/Packages
+ 5969d176b839bbf4b6598d8cb30ed98c             1920 main/binary-arm64/Packages.gz
+SHA1:
+ 9e5d1575f4389176e433b1e5087bc7b69fe66258             6187 main/binary-amd64/Packages
+ 6d1c6db89345f541112b4f0513d84077406334ce             1922 main/binary-amd64/Packages.gz
+ 789d1ad0232780f86492a651275f9044793dcaa9             6189 main/binary-arm64/Packages
+ 74cb4aa5fd3091d393901303b32dbc90db7ede4a             1920 main/binary-arm64/Packages.gz
+SHA256:
+ b167dd8a693bbb8bb208256f379dad178d5eee553878cb79157a0d35c014bf48             6187 main/binary-amd64/Packages
+ 001d3e5423bcd168f8db746893f39a95bf3b8acfbc4ae7b17fb925de2ca6a926             1922 main/binary-amd64/Packages.gz
+ dd5f9832ba0a648965bf66f24cc2d3b02856a1d4aa9d4dbaed7ab41ab422a3bf             6189 main/binary-arm64/Packages
+ a5fd7cdbd4ddff2512b7390104d14628d5f9b43de5127f9db52958908ce12505             1920 main/binary-arm64/Packages.gz
+SHA512:
+ db7823af2effa9d66de2c59445755b3ebbdfd28c16128a5227d08925307a72571273acbeb298eb7b25e076562df8eddc6bb0ddf08d47867787bc6eb4827cb558             6187 main/binary-amd64/Packages
+ 8069cb045e199c08b4e120a7d9eaee5e7679c8a29d496faa41690a05a1d7f3185a089335ffca39c84e798807b9cbdd5d4e2a3b4009af9a071a373f613f19dbe1             1922 main/binary-amd64/Packages.gz
+ b8fe55cfb2a790b764e9f8c73b16dd10344eea8ae55680f87eb968b1ed3bd672cfd64d448b9d331e1cd5e2bd28be7b6797bfe63416656b73295d89cbf49569d5             6189 main/binary-arm64/Packages
+ 3ca92af0a702fa739742395f71c85a4978f7880f52dae407140c09ad4179cf73cb6b315d342dec53debec93a6c8b7fe3cafd3157572599b68bd69d2d68dab61a             1920 main/binary-arm64/Packages.gz

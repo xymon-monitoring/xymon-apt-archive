@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: trixie-release
+Components: main
+Date: Sat, 02 Jan 2027 06:30:24 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie-release
+MD5Sum:
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-amd64/Packages
+ 16d4f067463f20b61802027842c6beac               29 main/binary-amd64/Packages.gz
+ d41d8cd98f00b204e9800998ecf8427e                0 main/binary-arm64/Packages
+ 16d4f067463f20b61802027842c6beac               29 main/binary-arm64/Packages.gz
+SHA1:
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-amd64/Packages
+ 9c7545c7fc1f1908e3330de8871856e359503faa               29 main/binary-amd64/Packages.gz
+ da39a3ee5e6b4b0d3255bfef95601890afd80709                0 main/binary-arm64/Packages
+ 9c7545c7fc1f1908e3330de8871856e359503faa               29 main/binary-arm64/Packages.gz
+SHA256:
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-amd64/Packages
+ cd8fae89f06a997375b7d88423508c318b6416bd625823e2a7e723a742cedd60               29 main/binary-amd64/Packages.gz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855                0 main/binary-arm64/Packages
+ cd8fae89f06a997375b7d88423508c318b6416bd625823e2a7e723a742cedd60               29 main/binary-arm64/Packages.gz
+SHA512:
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-amd64/Packages
+ aafaf378748ba0f632c5b6e1ee672e2c99fa2bc36b3fa30dfd5951f24bd0ea34e8c4852f376eae3b239db1f8b9079145953e624c8a5414428b83c7590a9541e7               29 main/binary-amd64/Packages.gz
+ cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e                0 main/binary-arm64/Packages
+ aafaf378748ba0f632c5b6e1ee672e2c99fa2bc36b3fa30dfd5951f24bd0ea34e8c4852f376eae3b239db1f8b9079145953e624c8a5414428b83c7590a9541e7               29 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAms4mYAACgkQY53pI6oI
+kEpOLA//fTjKjiEhYf5PIkUoPPYa7zllKz2kaNW+gcQ+Dixrmo/56L3sDrqSl/zZ
+7rT0+IYQGVoDgInH95HGMWihsTp1eKKQVjj1eDoWFu5oGiYMZAhfdBR+8U43IXqH
+3sVEYiAeSVMC2bfMiJKwbSraPSDp/iD04EDLNCIOaalk7viLaCgwTVcg5YmZsKxu
+sR1Ig99FuZ4vZGdHlDtAEqTMYQRYCS1yAqyaTQizsQTPsS7vlOeNObkYR30ZLt01
+4KYa980Eu7mbhWBx5sr42Qo3x5Z5cJch4FJRbtpcI1bdfazfEgFI/PGBD6M8kL8n
+YH0G4PdP9RAe5VGHo+osP6MVFzdNxmTejY8vQBKYkLXoCcFTt8QwmCClkZnYkj19
+FL0tTmA8Nz10/RGS/cg/76M+2K/nvn2cLPiDhmGOKW1AHufoeXZnWL1Mv11+NXZb
+N3sw+6pPooMSqOe3kPZTM96+Hm2OdVM8h/7TTaQuuM2JNVFI6ClCHUHUZFKS7H43
+sdN+3o64Xy5svOz9j8SibS3VSSRpGo7easEqso/SBsHigJybwX2u6T1bBw9sz0s6
+TsZ8BRLYyaqd1N9rLNvxnXkGN/Q9UxCIJH24KFiBZKOURM2yeWQCdSqUtrrg83Fy
+gVZfu0I819HplYnwGfULchU823eXPiitV8YmnTa34l29nwniI0s=
+=vQfY
+-----END PGP SIGNATURE-----

@@ -1,0 +1,46 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: trixie-preview-next
+Components: main
+Date: Sat, 02 Jan 2027 06:30:24 +0000
+Label: Xymon
+Origin: xymon-apt
+Suite: trixie-preview-next
+MD5Sum:
+ 2aba16d8e3e345a65119189d6bae651a             6341 main/binary-amd64/Packages
+ 142daa6bc9f7e278b0c6d28a4d067dee             1959 main/binary-amd64/Packages.gz
+ 7704f10fac07bbaf677f66095ef09459             6341 main/binary-arm64/Packages
+ 50d109f2349cf0d07e1d948032a531be             1950 main/binary-arm64/Packages.gz
+SHA1:
+ cb4c495022a79f6a1b0ff8777c7dd0881e87732f             6341 main/binary-amd64/Packages
+ 329e4263188f17ba2a89f54d8fa05968ceb92bb0             1959 main/binary-amd64/Packages.gz
+ 7797ace1e98ea018c00193f2cd330193367a757b             6341 main/binary-arm64/Packages
+ de4e93953b867815f1b634a644c210c2bfd076bd             1950 main/binary-arm64/Packages.gz
+SHA256:
+ aa40ac1a99269d8cf93f72b6fd0f1286e851d9ab5375b6df11ae845b1867115b             6341 main/binary-amd64/Packages
+ 78108c99d08c1574f7786e9e9bc56467f5cfed670100119452b40cf55487741d             1959 main/binary-amd64/Packages.gz
+ dec938e5aa95a9e41b4f3ee031c7511962701622d11e64859d3bfc381577438a             6341 main/binary-arm64/Packages
+ 05da06f66ec3aaaff302207f3ee6e2072c2a307f8ac44267c9cd5309bf2577e4             1950 main/binary-arm64/Packages.gz
+SHA512:
+ a3b16035a41777368d0b74bf6da50b45c090783dcd4b6fde4335880131a9f0a9e8d42b4407d32e4aafa3d4295b0ad523f272e1bd8bd18b4d9a76282a6f7f3de5             6341 main/binary-amd64/Packages
+ dddfdc7f57a9e0f1e8c36d27b708b9c17a3a592208c20f1a0a443352e2250331d413a402a707d3556bf1503ef5e3c5fb71156d2a04cf6b9f06dc53d5b0c3c272             1959 main/binary-amd64/Packages.gz
+ c24c135679a84194b5dcd329e8de9d5eb31cbaa5faaafad5167b0b08bbfea84f65d390d49d4b1f578c9060b62083169a110081a83438164115228a9e73b3a7c9             6341 main/binary-arm64/Packages
+ e61ada98616543a400c64af2adf5b0425038fff0f2643a7f12afb685f96cd3165f707873819dac3d81cbaa8ee0d8e97b90f452d541efbe5674f449ba6eb6975a             1950 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEvST7hxVNVhtm9mbfY53pI6oIkEoFAms4mYAACgkQY53pI6oI
+kEpx1BAA1ZsaZl+eYgPjVfCqUpFlOLpRnmctGWLSdN9nHvW6RR8PYaXm2+Uv7TFn
+LQqKMyUaoK5agvuRobkIyTS13TlqjTqmcCn/Dfug6mY58niXGDI1QzM5FfBJt0W2
+euvyoG7N4qXwRRJD3zObfiVl0Dj2rnHK0RMXDmfVb2Ya7U3vdYSAyILWPCwMXVqm
+XaObVFBa7lYhi5Z6kEGn61dk3rljYVyQLJs9HMlbfm8yu3hHkDcZzHkzEax7wOeP
+sTZPkPajtWpfi1uYetcK6WR989FlFIy+OTH4aoBhwHyBaXFeaAV5e6XKLtnq27hR
+xSE5tjHPXMQn18NjQo642T1032Rw9Pzayt0tkoMgwvUNdgX3t0maPYwJeITfW6yE
+PYtwF14eT/ImQC5Tm+DG+1ex8vAeHfymSZBhTi32yHMHpzzzqpPJQv9aeGnPU15M
+YuAiqdLEcPIBCkHgvQN5xxv+Ys82XssY9eDvi9FcUrSV93XFE/fO/aEUxZ3G0wJO
+lkqMgBPajHIMxqJcwYAUU1pbWrixGb/y997yliEa04Q39F3NRKS+XVlF8h+8G08y
+UrRUs/9hvHe6qgRM78YjqXAtQRJQlifFnn5Gjtz+kiq5W3zIgf1pt9obgKH1xwkN
+j+KFD07P9J+dJe8N5zh9PoIRwBMCjebhEu1UTmTlbCUnmMbCnco=
+=JzWM
+-----END PGP SIGNATURE-----

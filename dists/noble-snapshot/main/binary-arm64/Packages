@@ -1,0 +1,610 @@
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202611290302.bb71a92-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1407
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202611290302.bb71a92-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 326464
+MD5sum: 6dc0fd393020b52a5989e03eb9b66c32
+SHA1: d8b15850378ebe0c6ed489b51e968584c788e021
+SHA256: 969a17efeef56ff3d1070ff1b92df134fef40dc9b73fa7752653ced23c533691
+SHA512: 1705ffa1624d01fa21a44f5cd232b3147f1aaf00ae67435e6e552b3ef8257dbcd38ec09acc50fdbbd54d9a9c8f53ab46de6e5c8801b609c37a1089d14b0d0e2f
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202611302100.441ec4e-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1407
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202611302100.441ec4e-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 326906
+MD5sum: ce273a8164b8ed8c8154b108d1efa7f4
+SHA1: 28a8d6f00b241a3a6bdd3fe97aa24e9ae3e2cd34
+SHA256: 482b756bdbd22998e441c9f31b9b73b498b02a0cc7ecfccb5b50582bb7e06872
+SHA512: 3a68116f0063009ec35621f5261eca799ebd19964fdec524f18f8016db1d9842821f3b71fba1b2c2235177e315865efd627ada520d10a776593fb58d300431a2
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202612030652.2ba77b3-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1422
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202612030652.2ba77b3-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 334222
+MD5sum: a872784f44e5dff588acff9b4e3867f8
+SHA1: 9012488e1ce7d473110b8e59557a1af9dc8b17de
+SHA256: 020e2e4f6462d622de711cd2c96fbdeceaeba4d98b32e7326c135ecfa97df1ee
+SHA512: 1fdc9f0651b2c5804b935a8223a9ee9b01a7405461e0d13cb4f8fc92ee35ca1a92f2acb14ac975ffb6da3305cafa046aa6b881b3211312e7280ec596cbd26d52
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202612051522.23ff60c-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1422
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202612051522.23ff60c-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 334348
+MD5sum: e889d81be13e92acb866d5fc6ad4a6a2
+SHA1: 30b405e1b109162db820f2e06dd74f232544a0bf
+SHA256: 321b13b2c97476eabc1d0cb0a647a9825e45f5236163c94e5509e11027fbb94e
+SHA512: 480c4fa3c84f1c02ffb95bde2562752d558b7e4a718710b89c8ce4bae8d98e6c2481255bb9e400667ac71ec843829770ba695351d6e68c72f82c5cfab4edc086
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202612111157.e3fc525-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1422
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202612111157.e3fc525-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 334358
+MD5sum: e9e0c0c192e56d5a386b70c8c8b6171e
+SHA1: 1c60852f19dc61f72d04738f76979109d8c8b9e2
+SHA256: 331308d41f81ac2b08b41c839c62f05c8ec15f5f753a02f93e4e2b0d848a1d66
+SHA512: 12b5830e18ecb9912649982051004081e3e2ea1f2792d1196315859dc83878692e6270f67d4905ee02b2648fceed782dfeb00778356d643c5ae103ebf0220016
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202612151810.dc22fa9-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1422
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202612151810.dc22fa9-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 334704
+MD5sum: 4c0905675badd78472306280d37e1895
+SHA1: caf661c64b3a9cbfc10fd0cd9cd223995fba74db
+SHA256: 21e2b56cad5855f34e7282eae58ce5eca04bbe139defc7235a3ac3c87ab90440
+SHA512: 48a4e492c0619cf15f57504783bbd196b73a7ec99dd1701c8990cba9b500d9d6cd533588a71bb5a08b1c1d090ff577d3721bd11ec950c3776e6eaf64f77555a8
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202612292206.18e7e4c-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1422
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202612292206.18e7e4c-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 334854
+MD5sum: d2f6066c9e3d985293f5d18e751e55d2
+SHA1: 04a30ee8499b490031b7a301b7fba265537dcbae
+SHA256: e88a3c1ce061940f80664aad65b410e3792296f781c9cf16ac70ad1beabdce3b
+SHA512: dd6f13b3705c9a777865a71d5770ed3242823901686ddd0fddfd895bff507fd549c39d9c669ee4fefa4591893b4cc78ecb642446d59f66fd6ba6f6a62dae2f3e
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202612301200.958f23b-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1422
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202612301200.958f23b-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 335112
+MD5sum: 124a473b1aa85d97cf2c6e02ee7cfce5
+SHA1: f7cdd8d2cf5bc47287b421f1e79633fdba49da64
+SHA256: 14035980794b210a9e91311ed40e69f2a4e49793d30153fb129c4353e331df1a
+SHA512: 424ce325a38d068e5378b46dc4ebe82934bd618043915c29929845968121bee0fdcdbacfe9f6361f18bb9ce0ae9c82aa42153b239649b9a51efecb9afddd1780
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202612311645.da04882-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1422
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202612311645.da04882-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 335612
+MD5sum: c0d019c6657a5ff53c53be4d02f24b4e
+SHA1: 409bfaca140d6b29cfd50c9d14d4a82a55646d4f
+SHA256: 04f8d3cc170d69b940313cd472923fbf4d99114d4fd7a4a91fe5ad197f77a6fa
+SHA512: e0d37b04beac76f2fa36c5e95a20580b8cc043c650edd0a8371274b585923be726a2e7a95ab136f4d7eadc0595ed69623fa9df4423b9809c8e3748146c9d2c55
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon-client
+Architecture: arm64
+Version: 4.3.32~git202701020244.0409021-0~~xymon24.04+202611301506p09da376
+Section: net
+Source: xymon
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 1422
+Pre-Depends: debconf | debconf-2.0
+Depends: lsb-release, net-tools, procps, systemd | systemd-standalone-sysusers | systemd-sysusers, libc6 (>= 2.34), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0)
+Suggests: xymon-plugins | hobbit-plugins
+Breaks: xymon (<< 4.3.30-2)
+Replaces: xymon (<< 4.3.30-2)
+Filename: pool/noble-snapshot/xymon-client_4.3.32~git202701020244.0409021-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 336462
+MD5sum: 093b118c437e29fac4ad9db370e7d890
+SHA1: db8e7d26a9757131e509cc851532b7578774371f
+SHA256: 527fea4528d8095f726773b67d1f1d468e55c4e6106e95cb13281fda72c623b6
+SHA512: e3ba161a726f23e8523a7a5d1150cec160cffdf75a90dd8b53ff798466f00df2a5ff4cd685f1811df447c291fab86cb532d8e8866943c7dfafe660d3e9383783
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: client for the Xymon network monitor
+ Client data collection package for Xymon (previously known as Hobbit).
+ .
+ This gathers statistics and data from a single system and reports it to
+ the Xymon monitor. You should install this package on all systems if you
+ have a Xymon server running.
+ .
+ Additional checks are available in the package hobbit-plugins.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202611290302.bb71a92-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10066
+Depends: fping, xymon-client (= 4.3.32~git202611290302.bb71a92-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202611290302.bb71a92-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2477844
+MD5sum: 21049cde4445893825326b5d4c2d59fc
+SHA1: 15a8d086d3b0b19740e9a1a4ef727811dbba098b
+SHA256: 894a4e0e18a6bdbdaf6b5096f6a4a04372ecea6ca0b1a7ee0a286673ef5ce93e
+SHA512: fb8881eae541ddbe65251d589b21d354214b1d7e6ee8a526583588f067a595eced9296c4aef5eefd7ea7d6d74e4e78eb260aa49314b3a642fe95065722d13b75
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202611302100.441ec4e-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10066
+Depends: fping, xymon-client (= 4.3.32~git202611302100.441ec4e-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202611302100.441ec4e-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2477724
+MD5sum: 97b4f86aa71aabb10e0472cbc0712158
+SHA1: b183004570f5b71b78fca3ad9f5bc6e8b5115994
+SHA256: 3ed635d02a77a1f8cb2184fecd7d0e06d2e18292549b36c63eddbd3f39f9b24b
+SHA512: 67b590d72f2bd111a49452c81bce56c968b18d186836d076c67ef9fce4e2722d10ed8897b51de541638322f53904e63671d4f24f829b1e63ebb68c02e8c0747e
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202612030652.2ba77b3-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10068
+Depends: fping, xymon-client (= 4.3.32~git202612030652.2ba77b3-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202612030652.2ba77b3-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2481038
+MD5sum: e9a40500b86fb909e53112eb33ed647e
+SHA1: 91d96a469ca7405eef42b5544b427f3e03ba021e
+SHA256: e06e0a88158e3be3f0a9c75ba9ad4e7139fbf581c56797a516ac02200b071d45
+SHA512: 9bd3ed20b974a79b447e28168ee2804cc6479a4600bd20930b0960f5dcc214a7552417d5ad63b3352286d83488b705974e57cffd3c0dc1cd343351e35a49bb6f
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202612051522.23ff60c-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10068
+Depends: fping, xymon-client (= 4.3.32~git202612051522.23ff60c-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202612051522.23ff60c-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2481234
+MD5sum: 4759a7096c3435be650b86781850e0f7
+SHA1: 610db226dce39d8d5dbcd317a9a63832cd4506dc
+SHA256: d9b89cc39ae2c87d819268bfe3d09672569afafa1039123673e707a26a38a415
+SHA512: 858a67953333d770bc23bc8a90f0fb9f07ffde28ca0d21825742f915f978ba4e4760320f84c0fadf4642ea2ac8f73f387a4ab01a3c9ff3409262c6292ace34a6
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202612111157.e3fc525-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10068
+Depends: fping, xymon-client (= 4.3.32~git202612111157.e3fc525-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202612111157.e3fc525-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2481292
+MD5sum: 8fdecf4f73fd48129c1a42a02592358a
+SHA1: 53a7f21105616c13d91d239e5fc5a6181b0631ff
+SHA256: 7b9f09ce24957497b76fb62b8147f86c869170944502dcf63ce4bb1df61b8b2c
+SHA512: 5fce775932ccd553ef951947175435ac5c1fdf72202c2a0bb937a2d2692e47e52b3242161506d57d266351d5c9a1bc2d3c5206e9b893077f2c7de0d440b7730a
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202612151810.dc22fa9-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10065
+Depends: fping, xymon-client (= 4.3.32~git202612151810.dc22fa9-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202612151810.dc22fa9-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2480300
+MD5sum: 67e1dbc6b072166b4ff7a8b4fb1fe5c1
+SHA1: 653fbbe4a73c3ead9c32dd378996407224176024
+SHA256: 099828cce5c5ae866b493f799ef43ec804c4aad9501ef00234c9cc9d1dfbf133
+SHA512: 20937718c225702fe1344957ce8dc514129947430cc9acbed6b4127601004bee739de828a6eab608a5aaf23a71902f8b1ea7057dab602d7c040632118f489a06
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202612292206.18e7e4c-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10065
+Depends: fping, xymon-client (= 4.3.32~git202612292206.18e7e4c-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202612292206.18e7e4c-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2480432
+MD5sum: f0536b67d1dd7d6da6b5452be2e6ffc0
+SHA1: 2da1dcdf192192da07c658b04e5f6652b0cd7d63
+SHA256: 7532cc6f5649ed5eb53e7adce7205e4372270e5f402611099a4d41ca865ce88c
+SHA512: 16b9249661e1c095e41f52148b7216d069a7be83426da3246b353d88b7a85f671bd1d58ccb51fd7ae856d0713e13b97b271c43e52e2614bb3941275ae1bdf727
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202612301200.958f23b-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10065
+Depends: fping, xymon-client (= 4.3.32~git202612301200.958f23b-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202612301200.958f23b-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2480566
+MD5sum: 930069b717561e3b73d5d5ed7b5b27f9
+SHA1: ccb4eee3b8bf9a249247b377d50284dce1a86b3a
+SHA256: 7f5eddfb71fc6a9e70e267d1f1a064a0d5e700bad405330aebdeea5c7047acd9
+SHA512: 0fcba097625c9405ca39060c755c877d9868623a2abab80eb648d15aefedc550bdbb979945707f5603560e50e43df381f6ca2a96875897a1ba4a549f61ac1a36
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202612311645.da04882-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10071
+Depends: fping, xymon-client (= 4.3.32~git202612311645.da04882-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202612311645.da04882-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2482794
+MD5sum: 0f65cc92c3f323e0218da4f2139fc6e3
+SHA1: 8ccfba9063f6920aa6be6801f3faa395e93ebb42
+SHA256: 6202f5207b47f20ec4b7bf4169b5d94b667b5e49d700e1d873b15872d1b37b4d
+SHA512: 1fd16e6234f762cc6f268d5183819bfc88fcca043c9db35b5db7e2c6b61f6c1f1ab88f48748e86f0713054a93ba2631ae0c998189f2e2e5c94d2398f54ae79b8
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
+Package: xymon
+Architecture: arm64
+Version: 4.3.32~git202701020244.0409021-0~~xymon24.04+202611301506p09da376
+Section: net
+Maintainer: Axel Beckert <abe@debian.org>
+Installed-Size: 10072
+Depends: fping, xymon-client (= 4.3.32~git202701020244.0409021-0~~xymon24.04+202611301506p09da376), libc6 (>= 2.34), libcares2 (>= 1.7.0), libldap2 (>= 2.6.2), libpcre2-8-0 (>= 10.22), librrd8t64 (>= 1.3.0), libssl3t64 (>= 3.0.0)
+Recommends: rrdtool, apache2 (>= 2.4.6-4~) | httpd
+Suggests: ntpsec-ntpdig
+Filename: pool/noble-snapshot/xymon_4.3.32~git202701020244.0409021-0~~xymon24.04+202611301506p09da376_arm64.deb
+Size: 2483042
+MD5sum: cb566df714b452cc901d4e0c66419ea7
+SHA1: 1cb4385cd04272c5eb8c33edae255ee3c4c88a23
+SHA256: 57db9a3b492b56b3ae8f4a6d1640dd1cac3cf4ce052d2f8215f4d56a95d95ccf
+SHA512: f9150415002ec2dc4c3912a43590b8191babf19c2657fc87ce431d395dc9ff07cc7f2e4b47eb99a11747ba7dd42735922c20467c04275c9d00d07118e1cca067
+Homepage: https://github.com/xymon-monitoring/xymon
+Description: monitoring system for systems, networks and applications
+ Xymon (previously called Hobbit) is a network- and applications-
+ monitoring system designed for use in large-scale networks. But it will
+ also work just fine on a small network with just a few nodes. It is
+ low-overhead and high-performance, with an easy to use web front-end.
+ .
+ Network services are monitored remotely. Machine health and
+ statistics are monitored through a locally installed client package
+ (xymon-client). Additional (remote as well as local) checks are
+ available in the package hobbit-plugins.
+ .
+ Alerts can trigger when monitoring detects a problem, resulting in
+ e-mails or calls to your pager or mobile phone.
+ .
+ Xymon has a great deal of inspiration from the non-free Big Brother
+ package, but does not include any Big Brother code.
+
